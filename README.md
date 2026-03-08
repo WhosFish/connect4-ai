@@ -29,6 +29,6 @@ connect4-ai/
 
 ## Authors
 
-- Yan Tong
-- Meena Hall
-- Payton Davis
+Yan Tong  
+Meena Hall  
+Payton Davis
