@@ -1,2 +1,28 @@
-# connect4-ai
-Connect4 AI using Minimax and Alpha-Beta Pruning (COMP6600 Project)
+# Connect4 AI (COMP6600 Project)
+
+This project implements an intelligent agent for the game Connect4 using classical adversarial search techniques.
+
+## Algorithms
+- Minimax
+- Alpha-Beta Pruning
+- Heuristic Evaluation
+
+## Project Structure
+
+src/
+    connect4_env.py
+    minimax.py
+    alphabeta.py
+    heuristic.py
+    main.py
+
+experiments/
+    evaluation.py
+
+report/
+    project_report.tex
+
+## Authors
+Yan Tong
+Meena Hall
+Payton Davis
