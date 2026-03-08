@@ -9,22 +9,23 @@ This project implements an intelligent agent for the game Connect4 using classic
 
 ## Project Structure
 
-connect4-ai
-│
-├── src
+```text
+connect4-ai/
+├── src/
 │   ├── connect4_env.py
 │   ├── minimax.py
 │   ├── alphabeta.py
 │   ├── heuristic.py
 │   └── main.py
 │
-├── experiments
+├── experiments/
 │   └── evaluation.py
 │
-├── report
+├── report/
 │   └── project_report.tex
 │
 └── README.md
+```
 
 ## Authors
 Yan Tong
