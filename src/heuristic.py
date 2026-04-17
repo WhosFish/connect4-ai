@@ -21,14 +21,18 @@ def evaluate_window(window, piece, board, positions):
             playable_spots += 1
 
     if piece_count == 4:
-        score += 100
+        score += 10000
     elif piece_count == 3 and playable_spots == 1:
-        score += 15
+        score += 100
     elif piece_count == 2 and playable_spots >= 1:
-        score += 5
+        score += 10
 
-    if opp_count == 3 and playable_spots == 1:
-        score -= 80
+    if opp_count == 4:
+    score -= 10000
+    elif opp_count == 3 and playable_spots == 1:
+        score -= 120
+    elif opp_count == 2 and playable_spots >= 1:
+        score -= 10
 
     return score
 
